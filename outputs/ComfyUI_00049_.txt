@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, head and shoulders, close-up, black hair, blue eyes, hair intakes, black velvet collar, silver crescent pendant, dangling earrings, windblown bangs, thoughtful expression, parted lips, looking at viewer, deep navy background, scattered glowing stars, cool moonlight
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

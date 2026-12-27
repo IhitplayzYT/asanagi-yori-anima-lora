@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, hair bun, sleeveless dress, cardigan, art studio, paint-splattered apron, holding a paintbrush, standing before a large canvas, colorful paint palette, side view, one hand raised, late afternoon light
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

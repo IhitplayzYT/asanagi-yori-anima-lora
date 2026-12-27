@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, close-up portrait, face focus, black hair, blue eyes, flower hair ornament, kimono collar, delicate gold necklace, small blue earrings, cheerful smile, eyes sparkling, head tilt, soft pink background, floating petals, pastel lighting
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

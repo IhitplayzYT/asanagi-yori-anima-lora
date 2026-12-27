@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, portrait, close-up, face focus, black hair, blue eyes, loose side braid, high-neck knit sweater, layered pearl necklace, tiny star earrings, gentle blush, half-closed eyes, looking to the side, dreamy expression, warm cream background, soft golden light
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

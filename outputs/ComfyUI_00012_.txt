@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, hair intakes, sweater vest, white shirt, sleeves rolled up, holding doughnut, cozy bookshop cafe, guitar case beside chair, rainy window, scattered flower petals, steaming mug, seated, looking down, relaxed smile, afternoon sunlight
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, ponytail, earrings, black jacket, collared shirt, purple necktie, holding microphone, headphones around neck, small live house stage, neon lights, floating paper stars, crowd silhouettes, energetic expression, spotlight, three-quarter view
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

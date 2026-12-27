@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, close-up, head and shoulders, face focus, black hair, blue eyes, hair intakes, sidelocks, white shirt, black ribbon choker, small silver earrings, tiny blue flower hairpin, soft smile, slight head tilt, looking at viewer, blurred lavender background, delicate rim light
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

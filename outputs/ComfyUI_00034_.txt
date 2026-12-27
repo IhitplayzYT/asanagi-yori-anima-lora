@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, hair intakes, sidelocks, elegant evening gown, red gown, black layering fown, high collar, lace gloves, ribbon choker, standing, grand ballroom, mirrored walls, crystal chandelier, golden confetti, facing to viewer. dramatic warm lighting, above hip close up
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

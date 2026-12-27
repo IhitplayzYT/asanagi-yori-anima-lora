@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, hair bun, hair ornament, floral kimono, obi, wide sleeves, holding lemon tea, disposable cup, lemon slice, train station platform, paper lanterns, autumn leaves, gentle breeze, head tilt, looking at viewer, warm light
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts

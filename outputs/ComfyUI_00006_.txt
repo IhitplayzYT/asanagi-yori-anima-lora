@@ -1,0 +1,3 @@
+AzYori, 1girl, solo, black hair, blue eyes, hair intakes, sidelocks, short hair with long locks, school uniform, white shirt, sweater vest, pleated skirt, holding guitar, playing guitar, rooftop, rainy evening, reflections, city lights, windblown petals, looking to the side, soft smile, cinematic lighting
+---
+lowres, blurry, bad anatomy, bad hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, malformed limbs, duplicate, multiple views, cropped, out of frame, text, watermark, logo, signature, jpeg artifacts
