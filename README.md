@@ -333,3 +333,8 @@ The images show what this adapter and workflow produced in selected runs. They d
 - [Generation guide](docs/generation-guide.md) — first run, prompt construction, sample prompts, controlled testing, and output interpretation.
 - [Training specification](docs/training-specification.md) — each configuration key, dashboard, caches, precision, buckets, and data-review process.
 - [Troubleshooting and validation](docs/troubleshooting.md) — ComfyUI/model issues, training failures, symptom triage, and validation checklist.
+
+## Checkout on
+## Check out on Github and Civitai
+[Hugging Face](https://huggingface.co/Ihitplayzyt/asanagi-yori-anima-lora)
+[Civitai](https://civitai.com/models/3098069/yori-asanagi-or-whisper-me-a-love-song)
